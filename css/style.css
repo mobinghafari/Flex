@@ -1,0 +1,157 @@
+body {
+    background-color: rgb(255, 255, 255);
+}
+
+.banner {
+    display: flex;
+    justify-content: space-around;
+}
+
+.banner>span:nth-of-type(2) a {
+    margin: 0 .5em 0 .5em;
+    font-size: small;
+}
+
+.banner>span:nth-of-type(2) {
+    width: 500px;
+    position: relative;
+    transform: translate(40%, 0);
+}
+
+.banner>span:nth-of-type(3) a {
+    padding: .5em;
+    background-color: rgba(0, 0, 139, 0.738);
+    border-radius: .5em;
+    color: aliceblue;
+    font-size: small;
+}
+
+.banner>span:first-of-type {
+    width: 17px;
+    margin: 0 3em 0 0;
+    font-size: small;
+}
+
+.flex {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 1em;
+}
+
+.flex>div:nth-child(2) {
+    width: 500px;
+
+}
+
+.flex>div:nth-child(3) a {
+    color: red;
+}
+
+.flex+div {
+    display: flex;
+    justify-content: center;
+}
+
+.flex+div>a {
+    margin: 2em;
+}
+
+.flex+div+div {
+    display: flex;
+    justify-content: center;
+}
+
+.flex+div+div>div {
+    width: 85%;
+    height: 1px;
+    background-color: black;
+}
+
+.flex~div:nth-of-type(4) {
+    display: flex;
+    justify-content: center;
+    padding: .5em;
+}
+
+.flex~div:nth-of-type(4) a {
+    margin-left: 1em;
+}
+
+.flex~div:nth-of-type(4) a:nth-of-type(3) {
+    color: red;
+}
+
+.flex~div:nth-of-type(4) a:nth-of-type(5) {
+    color: red;
+}
+
+.flex~div:nth-of-type(4) a:nth-last-of-type(1) {
+    color: red;
+}
+
+.text {
+    display: flex;
+    justify-content: center;
+}
+
+.text div:nth-child(2) {
+    display: flex;
+    justify-content: space-around;
+}
+
+.text>div:first-of-type {
+    display: flex;
+    justify-content: space-around;
+    width: 50%;
+}
+
+.text>div:first-of-type>div:first-child {
+    text-align: left;
+    width: 750px;
+    height: 900px;
+    text-transform: capitalize;
+}
+
+.text>div:first-of-type>span img {
+    width: 400px;
+    padding: .5em;
+}
+
+.text>div:nth-child(3) img {
+    width: 400px;
+    padding-left: 2em;
+    margin-top: .5em;
+}
+
+.text>div:nth-child(2) {
+    width: 1px;
+    height: 600px;
+    background-color: rgb(177, 177, 177);
+    margin-top: .5em;
+    text-transform: capitalize;
+}
+
+.text>div:nth-child(3) {
+    width: 35%;
+}
+
+.text>div:first-of-type>div:first-child>span {
+    font-weight: bold;
+    font-size: large;
+}
+
+.text>div:first-of-type>div:first-child>div {
+    color: rgb(160, 160, 160);
+}
+
+.text>div:first-of-type>div:first-child>div:first-of-type {
+    height: 100px;
+}
+
+.text>div:nth-child(3) div {
+    word-break: break-all;
+    width: 390px;
+    padding-left: 2em;
+    font-size: x-large;
+    text-transform: capitalize;
+}
